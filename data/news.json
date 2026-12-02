@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T18:39:35+09:00",
+ "updated_at": "2026-12-03T01:31:40+09:00",
  "items": [
   {
    "id": "2169b30d172e",
@@ -8,7 +8,25 @@
    "source_id": "setagaya",
    "source": "世田谷区",
    "category": "区",
-   "published_at": "2026-12-01"
+   "published_at": "2026-12-02"
+  },
+  {
+   "id": "6268942b34bc",
+   "title": "子どものけんりフェス×welcome baby ♡ family FES を開催しました！",
+   "url": "https://www.city.setagaya.lg.jp/02236/35524.html",
+   "source_id": "setagaya",
+   "source": "世田谷区",
+   "category": "区",
+   "published_at": "2026-12-02"
+  },
+  {
+   "id": "1917f3d767d6",
+   "title": "ぶりっじママ・パパ会議",
+   "url": "https://www.setagaya-kosodate.net/info/28082/",
+   "source_id": "kosodate-net",
+   "source": "せたがや子育てネット",
+   "category": "民間",
+   "published_at": "2026-12-02"
   },
   {
    "id": "907ce684853d",
@@ -450,15 +468,6 @@
    "source": "世田谷区",
    "category": "区",
    "published_at": "2026-11-03"
-  },
-  {
-   "id": "6268942b34bc",
-   "title": "子どものけんりフェス×welcome baby ♡ family FES 開催！",
-   "url": "https://www.city.setagaya.lg.jp/02236/35524.html",
-   "source_id": "setagaya",
-   "source": "世田谷区",
-   "category": "区",
-   "published_at": "2026-11-02"
   },
   {
    "id": "0bdd1a55f8ca",
@@ -1287,6 +1296,15 @@
    "source": "世田谷区 両親学級ポータル",
    "category": "区",
    "published_at": "2026-07-16"
+  },
+  {
+   "id": "9c69c6c3f9d1",
+   "title": "「せたがやの教育」127号(令和8年7月15日発行)",
+   "url": "https://www.city.setagaya.lg.jp/02028/34168.html",
+   "source_id": "setagaya",
+   "source": "世田谷区",
+   "category": "区",
+   "published_at": "2026-07-15"
   },
   {
    "id": "714f7b16a8fc",
