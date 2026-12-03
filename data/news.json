@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-03T01:31:40+09:00",
+ "updated_at": "2026-12-04T05:48:24+09:00",
  "items": [
+  {
+   "id": "93b213d5d544",
+   "title": "私立幼稚園の入園について",
+   "url": "https://www.city.setagaya.lg.jp/02236/1654.html",
+   "source_id": "setagaya",
+   "source": "世田谷区",
+   "category": "区",
+   "published_at": "2026-12-03"
+  },
+  {
+   "id": "b17e290c980d",
+   "title": "みかんとサンタさんから欲しいもの",
+   "url": "https://www.setagaya-kosodate.net/info/28089/",
+   "source_id": "kosodate-net",
+   "source": "せたがや子育てネット",
+   "category": "民間",
+   "published_at": "2026-12-03"
+  },
   {
    "id": "2169b30d172e",
    "title": "令和9年4月採用 世田谷区子どもの権利擁護機関相談・調査専門員（会計年度任用職員）募集",
@@ -207,15 +225,6 @@
    "source": "せたがや子育てネット",
    "category": "民間",
    "published_at": "2026-11-21"
-  },
-  {
-   "id": "93b213d5d544",
-   "title": "私立幼稚園の入園について",
-   "url": "https://www.city.setagaya.lg.jp/02236/1654.html",
-   "source_id": "setagaya",
-   "source": "世田谷区",
-   "category": "区",
-   "published_at": "2026-11-20"
   },
   {
    "id": "529c7dda12ce",
