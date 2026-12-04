@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T05:48:24+09:00",
+ "updated_at": "2026-12-04T19:28:55+09:00",
  "items": [
   {
    "id": "93b213d5d544",
@@ -106,6 +106,15 @@
    "url": "https://welcomebaby-setagaya.net/25656/",
    "source_id": "welcomebaby",
    "source": "世田谷区 両親学級ポータル",
+   "category": "区",
+   "published_at": "2026-12-01"
+  },
+  {
+   "id": "dc84ef548955",
+   "title": "駒沢保育園の紹介",
+   "url": "https://www.city.setagaya.lg.jp/03025/1453.html",
+   "source_id": "setagaya",
+   "source": "世田谷区",
    "category": "区",
    "published_at": "2026-12-01"
   },
@@ -1233,15 +1242,6 @@
    "source": "世田谷区 両親学級ポータル",
    "category": "区",
    "published_at": "2026-09-01"
-  },
-  {
-   "id": "dc84ef548955",
-   "title": "駒沢保育園の紹介",
-   "url": "https://www.city.setagaya.lg.jp/03025/1453.html",
-   "source_id": "setagaya",
-   "source": "世田谷区",
-   "category": "区",
-   "published_at": "2026-08-27"
   },
   {
    "id": "863795232be0",
