@@ -1,6 +1,15 @@
 {
- "updated_at": "2026-12-13T17:56:22+09:00",
+ "updated_at": "2026-12-14T18:16:01+09:00",
  "items": [
+  {
+   "id": "885ce3605d0e",
+   "title": "第65回親と子のつどい野外ステージ出演団体を募集します！",
+   "url": "https://www.city.setagaya.lg.jp/02059/37382.html",
+   "source_id": "setagaya",
+   "source": "世田谷区",
+   "category": "区",
+   "published_at": "2026-12-14"
+  },
   {
    "id": "2abd5fb5d96f",
    "title": "クリスマス音楽会",
@@ -200,6 +209,15 @@
    "published_at": "2026-11-30"
   },
   {
+   "id": "99c3f25a07a6",
+   "title": "令和8年度 こどもスマイルムーブメント大賞 受賞企業・団体が決定しました！",
+   "url": "https://kodomo-smile.metro.tokyo.lg.jp/stp/kodomo/r8_awards_ceremony.html",
+   "source_id": "kodomo-smile",
+   "source": "こどもスマイルムーブメント",
+   "category": "都",
+   "published_at": "2026-11-30"
+  },
+  {
    "id": "219139d549fc",
    "title": "こどもスマイルムーブメントアンバサダー野口聡一さんによる特別授業の様子を公開しました！",
    "url": "https://kodomo-smile.metro.tokyo.lg.jp/stp/kodomo/special-lesson_r8_1.html",
@@ -314,15 +332,6 @@
    "source_id": "setagaya",
    "source": "世田谷区",
    "category": "区",
-   "published_at": "2026-11-20"
-  },
-  {
-   "id": "99c3f25a07a6",
-   "title": "令和8年度 こどもスマイルムーブメント大賞 表彰式を開催します！（11月30日）",
-   "url": "https://kodomo-smile.metro.tokyo.lg.jp/stp/kodomo/r8_awards_ceremony.html",
-   "source_id": "kodomo-smile",
-   "source": "こどもスマイルムーブメント",
-   "category": "都",
    "published_at": "2026-11-20"
   },
   {
