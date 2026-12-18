@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-16T18:22:57+09:00",
+ "updated_at": "2026-12-18T09:01:53+09:00",
  "items": [
+  {
+   "id": "5c9ebe30ea70",
+   "title": "ドイツのクリスマスを語ろう",
+   "url": "https://www.setagaya-kosodate.net/info/28209/",
+   "source_id": "kosodate-net",
+   "source": "せたがや子育てネット",
+   "category": "民間",
+   "published_at": "2026-12-17"
+  },
+  {
+   "id": "9c60381525c5",
+   "title": "親子が楽しみながら、小学校生活に前向きなイメージを持てるデジタルガイドブックができました！",
+   "url": "https://www.kodomoseisaku1.metro.tokyo.lg.jp/20261127_ikouki_book/",
+   "source_id": "kodomo-smile",
+   "source": "こどもスマイルムーブメント",
+   "category": "都",
+   "published_at": "2026-12-17"
+  },
   {
    "id": "46405b17d459",
    "title": "2027年 1月分の両親学級の申し込みは終了しました",
@@ -14,6 +32,15 @@
    "id": "21f060f993ac",
    "title": "しめ縄作りをしました♪",
    "url": "https://www.setagaya-kosodate.net/info/28197/",
+   "source_id": "kosodate-net",
+   "source": "せたがや子育てネット",
+   "category": "民間",
+   "published_at": "2026-12-16"
+  },
+  {
+   "id": "f678894376d7",
+   "title": "お片付け大作戦！",
+   "url": "https://www.setagaya-kosodate.net/info/28206/",
    "source_id": "kosodate-net",
    "source": "せたがや子育てネット",
    "category": "民間",
