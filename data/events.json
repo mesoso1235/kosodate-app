@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T10:39:45+09:00",
+ "updated_at": "2026-12-19T09:00:11+09:00",
  "items": [
   {
    "id": "8dc57b00773c",
@@ -109,6 +109,28 @@
    "place": "",
    "target": "",
    "url": "https://www.setagaya-kosodate.net/event/28047/",
+   "source": "せたがや子育てネット"
+  },
+  {
+   "id": "ea6e659d69c4",
+   "title": "産前・産後のセルフケア講座（2/5池尻）",
+   "start": "2027-02-05",
+   "end": null,
+   "time": null,
+   "place": "",
+   "target": "",
+   "url": "https://www.setagaya-kosodate.net/event/28048/",
+   "source": "せたがや子育てネット"
+  },
+  {
+   "id": "0eba265b1baa",
+   "title": "産前・産後のセルフケア講座（2/12深沢）",
+   "start": "2027-02-12",
+   "end": null,
+   "time": null,
+   "place": "",
+   "target": "",
+   "url": "https://www.setagaya-kosodate.net/event/28049/",
    "source": "せたがや子育てネット"
   }
  ]
