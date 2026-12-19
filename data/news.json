@@ -1,6 +1,15 @@
 {
- "updated_at": "2026-12-19T09:00:11+09:00",
+ "updated_at": "2026-12-20T08:39:16+09:00",
  "items": [
+  {
+   "id": "ef8c86f050a1",
+   "title": "松沢児童館 「おもちゃ病院」",
+   "url": "https://www.city.setagaya.lg.jp/03068/36513.html",
+   "source_id": "setagaya",
+   "source": "世田谷区",
+   "category": "区",
+   "published_at": "2026-12-20"
+  },
   {
    "id": "f04ab829020b",
    "title": "12月のころころすくすく",
@@ -995,15 +1004,6 @@
    "id": "0a04c182edbc",
    "title": "松沢児童館 子育て講座「赤ちゃんも大人もここちよい抱っこの講座」",
    "url": "https://www.city.setagaya.lg.jp/03068/36508.html",
-   "source_id": "setagaya",
-   "source": "世田谷区",
-   "category": "区",
-   "published_at": "2026-10-16"
-  },
-  {
-   "id": "ef8c86f050a1",
-   "title": "松沢児童館 「おもちゃ病院」",
-   "url": "https://www.city.setagaya.lg.jp/03068/36513.html",
    "source_id": "setagaya",
    "source": "世田谷区",
    "category": "区",
