@@ -1,6 +1,51 @@
 {
- "updated_at": "2026-12-20T08:39:16+09:00",
+ "updated_at": "2026-12-22T11:28:53+09:00",
  "items": [
+  {
+   "id": "ff1ef068816e",
+   "title": "うたごえひろばを開催します",
+   "url": "https://www.city.setagaya.lg.jp/01009/29241.html",
+   "source_id": "setagaya",
+   "source": "世田谷区",
+   "category": "区",
+   "published_at": "2026-12-22"
+  },
+  {
+   "id": "d3b5f4bc777f",
+   "title": "令和8年度の職業体験レポートを公開しました！",
+   "url": "https://kodomo-smile.metro.tokyo.lg.jp/notifications/512",
+   "source_id": "kodomo-smile",
+   "source": "こどもスマイルムーブメント",
+   "category": "都",
+   "published_at": "2026-12-22"
+  },
+  {
+   "id": "d1668d870d61",
+   "title": "（中高生世代対象）閉館時間帯の児童館で自習ができます",
+   "url": "https://www.city.setagaya.lg.jp/02247/23818.html",
+   "source_id": "setagaya",
+   "source": "世田谷区",
+   "category": "区",
+   "published_at": "2026-12-21"
+  },
+  {
+   "id": "cea02aa6b559",
+   "title": "世田谷版こども誰でも通園制度（乳児等通園支援事業）について",
+   "url": "https://www.city.setagaya.lg.jp/02243/29576.html",
+   "source_id": "setagaya",
+   "source": "世田谷区",
+   "category": "区",
+   "published_at": "2026-12-21"
+  },
+  {
+   "id": "dd47f59a368c",
+   "title": "1月予約制プログラムの予約開始",
+   "url": "https://www.setagaya-kosodate.net/info/28239/",
+   "source_id": "kosodate-net",
+   "source": "せたがや子育てネット",
+   "category": "民間",
+   "published_at": "2026-12-21"
+  },
   {
    "id": "ef8c86f050a1",
    "title": "松沢児童館 「おもちゃ病院」",
@@ -470,15 +515,6 @@
    "published_at": "2026-11-26"
   },
   {
-   "id": "d1668d870d61",
-   "title": "（中高生世代対象）閉館時間帯の児童館で自習ができます",
-   "url": "https://www.city.setagaya.lg.jp/02247/23818.html",
-   "source_id": "setagaya",
-   "source": "世田谷区",
-   "category": "区",
-   "published_at": "2026-11-26"
-  },
-  {
    "id": "f0592c79e8b7",
    "title": "区立希望丘保育園内おでかけひろば『にじ』",
    "url": "https://www.city.setagaya.lg.jp/03042/1248.html",
@@ -566,15 +602,6 @@
    "source_id": "kodomo-smile",
    "source": "こどもスマイルムーブメント",
    "category": "都",
-   "published_at": "2026-11-18"
-  },
-  {
-   "id": "cea02aa6b559",
-   "title": "世田谷版こども誰でも通園制度（乳児等通園支援事業）について",
-   "url": "https://www.city.setagaya.lg.jp/02243/29576.html",
-   "source_id": "setagaya",
-   "source": "世田谷区",
-   "category": "区",
    "published_at": "2026-11-18"
   },
   {
