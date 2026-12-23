@@ -1,6 +1,15 @@
 {
- "updated_at": "2026-12-22T11:28:53+09:00",
+ "updated_at": "2026-12-23T09:52:59+09:00",
  "items": [
+  {
+   "id": "0d289cf20b82",
+   "title": "九品仏地区新春こどもまつりを開催します（青少年九品仏地区委員会）",
+   "url": "https://www.city.setagaya.lg.jp/01020/35776.html",
+   "source_id": "setagaya",
+   "source": "世田谷区",
+   "category": "区",
+   "published_at": "2026-12-23"
+  },
   {
    "id": "ff1ef068816e",
    "title": "うたごえひろばを開催します",
@@ -17,6 +26,15 @@
    "source_id": "kodomo-smile",
    "source": "こどもスマイルムーブメント",
    "category": "都",
+   "published_at": "2026-12-22"
+  },
+  {
+   "id": "000e45f86be9",
+   "title": "冬休み！ 子ども・若者のためのおすすめ情報",
+   "url": "https://www.city.setagaya.lg.jp/02413/37642.html",
+   "source_id": "setagaya",
+   "source": "世田谷区",
+   "category": "区",
    "published_at": "2026-12-22"
   },
   {
