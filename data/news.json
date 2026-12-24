@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T09:52:59+09:00",
+ "updated_at": "2026-12-24T10:00:35+09:00",
  "items": [
   {
    "id": "0d289cf20b82",
@@ -8,6 +8,33 @@
    "source_id": "setagaya",
    "source": "世田谷区",
    "category": "区",
+   "published_at": "2026-12-23"
+  },
+  {
+   "id": "98cc74e0512e",
+   "title": "ふるさと納税「学校指定寄附」のご案内",
+   "url": "https://www.city.setagaya.lg.jp/02028/28185.html",
+   "source_id": "setagaya",
+   "source": "世田谷区",
+   "category": "区",
+   "published_at": "2026-12-23"
+  },
+  {
+   "id": "8c6b89098350",
+   "title": "世田谷区児童館閉館後施設開放事業嘱託員（指導員）の募集【令和9年4月1日付採用】",
+   "url": "https://www.city.setagaya.lg.jp/02247/37175.html",
+   "source_id": "setagaya",
+   "source": "世田谷区",
+   "category": "区",
+   "published_at": "2026-12-23"
+  },
+  {
+   "id": "141a67ca0878",
+   "title": "育業促進参画企業・団体活動レポートを公開しました【三菱地所株式会社】",
+   "url": "https://kodomo-smile.metro.tokyo.lg.jp/interviews/191",
+   "source_id": "kodomo-smile",
+   "source": "こどもスマイルムーブメント",
+   "category": "都",
    "published_at": "2026-12-23"
   },
   {
@@ -628,15 +655,6 @@
    "url": "https://welcomebaby-setagaya.net/24980/",
    "source_id": "welcomebaby",
    "source": "世田谷区 両親学級ポータル",
-   "category": "区",
-   "published_at": "2026-11-16"
-  },
-  {
-   "id": "98cc74e0512e",
-   "title": "ふるさと納税「学校指定寄附」のご案内",
-   "url": "https://www.city.setagaya.lg.jp/02028/28185.html",
-   "source_id": "setagaya",
-   "source": "世田谷区",
    "category": "区",
    "published_at": "2026-11-16"
   },
