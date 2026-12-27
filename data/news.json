@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-25T09:58:13+09:00",
+ "updated_at": "2026-12-27T09:15:09+09:00",
  "items": [
+  {
+   "id": "52a0240ed7c9",
+   "title": "年末年始休業のお知らせ（12/28～1/3）",
+   "url": "https://welcomebaby-setagaya.net/26318/",
+   "source_id": "welcomebaby",
+   "source": "世田谷区 両親学級ポータル",
+   "category": "区",
+   "published_at": "2026-12-26"
+  },
+  {
+   "id": "f2367126f705",
+   "title": "また来年！！",
+   "url": "https://www.setagaya-kosodate.net/info/28276/",
+   "source_id": "kosodate-net",
+   "source": "せたがや子育てネット",
+   "category": "民間",
+   "published_at": "2026-12-26"
+  },
   {
    "id": "f0592c79e8b7",
    "title": "区立希望丘保育園内おでかけひろば『にじ』",
@@ -143,6 +161,15 @@
    "source_id": "kodomo-smile",
    "source": "こどもスマイルムーブメント",
    "category": "都",
+   "published_at": "2026-12-18"
+  },
+  {
+   "id": "d542e1fa6eb3",
+   "title": "世田谷地域子育てミニメッセ なんとかなるなるみんなで子育てin池尻児童館",
+   "url": "https://www.city.setagaya.lg.jp/03061/37736.html",
+   "source_id": "setagaya",
+   "source": "世田谷区",
+   "category": "区",
    "published_at": "2026-12-18"
   },
   {
