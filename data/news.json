@@ -1,10 +1,19 @@
 {
- "updated_at": "2026-12-28T09:25:23+09:00",
+ "updated_at": "2026-12-29T12:19:07+09:00",
  "items": [
   {
    "id": "106fb61bb392",
    "title": "【令和9年4月1日採用】母子保健コーディネーター(会計年度任用職員）の募集",
    "url": "https://www.city.setagaya.lg.jp/02244/37874.html",
+   "source_id": "setagaya",
+   "source": "世田谷区",
+   "category": "区",
+   "published_at": "2026-12-28"
+  },
+  {
+   "id": "b4ca09a72f6b",
+   "title": "南桜丘保育園の紹介",
+   "url": "https://www.city.setagaya.lg.jp/03012/32059.html",
    "source_id": "setagaya",
    "source": "世田谷区",
    "category": "区",
@@ -846,15 +855,6 @@
    "source": "こどもスマイルムーブメント",
    "category": "都",
    "published_at": "2026-11-09"
-  },
-  {
-   "id": "b4ca09a72f6b",
-   "title": "南桜丘保育園の紹介",
-   "url": "https://www.city.setagaya.lg.jp/03012/32059.html",
-   "source_id": "setagaya",
-   "source": "世田谷区",
-   "category": "区",
-   "published_at": "2026-11-06"
   },
   {
    "id": "7d0935a3a2c0",
