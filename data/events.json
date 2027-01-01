@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T09:52:59+09:00",
+ "updated_at": "2027-01-01T10:44:51+09:00",
  "items": [
   {
    "id": "222e40a25eb6",
@@ -110,6 +110,17 @@
    "target": "",
    "url": "https://www.setagaya-kosodate.net/event/28049/",
    "source": "せたがや子育てネット"
+  },
+  {
+   "id": "9d565b9df9d5",
+   "title": "10月両親学級には空きがあります（10/2現在）",
+   "start": "2027-10-02",
+   "end": null,
+   "time": null,
+   "place": "",
+   "target": "",
+   "url": "https://welcomebaby-setagaya.net/24608/",
+   "source": "世田谷区 両親学級ポータル"
   }
  ]
 }
